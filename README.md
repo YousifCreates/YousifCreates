@@ -1,25 +1,16 @@
-<!-- Theme: "Nebula" — violet #A78BFA · cyan #22D3EE · pink #F472B6 · text #E2E8F0 · surface #1E1B4B · font Fira Code -->
+<!-- YousifCreates brand: cream #F3ECE4 · dark brown #2B211C · rust #C0502A · mocha #A47864 (site tints: tan #C9A793, button rust #A84322) -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:1E1B4B,50:6D28D9,100:22D3EE&section=header&text=Muhammad%20Yousif%20Memon&fontColor=E2E8F0&fontSize=42&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Generative%20and%20Agentic%20AI%20Developer&descSize=16&descAlignY=60&animation=fadeIn" />
+<a href="https://yousifcreates.dev"><img width="100%" src="assets/header.svg" alt="Muhammad Yousif Memon, AI and ML Engineer, yousifcreates.dev" /></a>
 
-```
- ██╗   ██╗ ██████╗ ██╗   ██╗███████╗██╗███████╗ ██████╗██████╗ ███████╗ █████╗ ████████╗███████╗███████╗
- ╚██╗ ██╔╝██╔═══██╗██║   ██║██╔════╝██║██╔════╝██╔════╝██╔══██╗██╔════╝██╔══██╗╚══██╔══╝██╔════╝██╔════╝
-  ╚████╔╝ ██║   ██║██║   ██║███████╗██║█████╗  ██║     ██████╔╝█████╗  ███████║   ██║   █████╗  ███████╗
-   ╚██╔╝  ██║   ██║██║   ██║╚════██║██║██╔══╝  ██║     ██╔══██╗██╔══╝  ██╔══██║   ██║   ██╔══╝  ╚════██║
-    ██║   ╚██████╔╝╚██████╔╝███████║██║██║     ╚██████╗██║  ██║███████╗██║  ██║   ██║   ███████╗███████║
-    ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝╚═╝╚═╝      ╚═════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚══════╝
-```
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=AI+Engineer+%E2%80%A2+Generative+%26+Agentic+AI+Developer;Multi-Agent+Systems+%E2%80%A2+RAG+%E2%80%A2+LangGraph;Full-Stack+AI+Products+with+FastAPI+%2B+React;AI+Automation+%26+Robotics+Instructor;3x+IBM+Professional+Certificates)](https://git.io/typing-svg)
+[![AI Engineer, LLM apps, RAG and AI agents](https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=20&pause=1000&color=C0502A&center=true&vCenter=true&width=820&lines=LLM+Apps+%E2%80%A2+RAG+%E2%80%A2+Multi-Agent+Systems;Full-Stack+AI+with+FastAPI+%2B+React;National+Finalist%2C+Alibaba+Cloud+AI+Hackathon+2026;AI+Automation+%26+Robotics+Instructor)](https://yousifcreates.dev)
 
 <p>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=YousifCreates.YousifCreates&left_text=PROFILE%20VIEWS&left_color=%231E1B4B&right_color=%236D28D9" height="28" alt="Profile views" />
-  <a href="https://github.com/YousifCreates"><img src="https://img.shields.io/badge/GitHub-YousifCreates-6D28D9?style=for-the-badge&logo=github&logoColor=E2E8F0&labelColor=1E1B4B" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/yousifcreates"><img src="https://img.shields.io/badge/LinkedIn-yousifcreates-0E7490?style=for-the-badge&logo=linkedin&logoColor=E2E8F0&labelColor=1E1B4B" alt="LinkedIn" /></a>
-  <a href="https://www.upwork.com/freelancers/yousifcreates"><img src="https://img.shields.io/badge/Upwork-yousifcreates-BE185D?style=for-the-badge&logo=upwork&logoColor=E2E8F0&labelColor=1E1B4B" alt="Upwork" /></a>
+  <a href="https://yousifcreates.dev"><img src="https://img.shields.io/badge/Website-yousifcreates.dev-C0502A?style=for-the-badge&labelColor=2B211C" alt="Website" /></a>
+  <a href="https://linkedin.com/in/yousifcreates"><img src="https://img.shields.io/badge/LinkedIn-yousifcreates-A84322?style=for-the-badge&logo=linkedin&logoColor=F3ECE4&labelColor=2B211C" alt="LinkedIn" /></a>
+  <a href="https://www.upwork.com/freelancers/yousifcreates"><img src="https://img.shields.io/badge/Upwork-yousifcreates-A84322?style=for-the-badge&logo=upwork&logoColor=F3ECE4&labelColor=2B211C" alt="Upwork" /></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=YousifCreates.YousifCreates&left_text=PROFILE%20VIEWS&left_color=%232B211C&right_color=%23A84322" height="28" alt="Profile views" />
 </p>
 
 </div>
@@ -32,8 +23,9 @@
 Name:       Muhammad Yousif Memon
 Brand:      YousifCreates
 Role:       AI Engineer | Generative & Agentic AI Developer
-Location:   Sindh, Pakistan
-Education:  BS Artificial Intelligence, University of Sindh, Jamshoro (2024 – 2027) | Grade A+
+Location:   Hyderabad, Pakistan (on-site and remote)
+Education:  BS Artificial Intelligence, University of Sindh, Jamshoro (2024 – 2027) | CGPA 3.93/4.00
+Website:    https://yousifcreates.dev
 Languages:  Sindhi (Native) · English · Urdu
 ```
 
@@ -55,8 +47,10 @@ visitor@yousifcreates:~$ cat profile.json
     "Machine Learning Engineer",
     "AI Automation & Robotics Instructor @ BBSHRRDB, University of Sindh"
   ],
-  "education": "BS Artificial Intelligence, University of Sindh, Jamshoro",
-  "location": "Sindh, Pakistan",
+  "education": "BS Artificial Intelligence, University of Sindh, Jamshoro (CGPA 3.93/4.00)",
+  "achievement": "National Finalist, Alibaba Cloud AI Hackathon Pakistan 2026 (RozNoor)",
+  "location": "Hyderabad, Pakistan",
+  "website": "https://yousifcreates.dev",
   "current_focus": [
     "Multi-Agent Systems",
     "Agentic AI",
@@ -125,22 +119,22 @@ CNN · RNN · LSTM · GRU · Transformers · Transfer Learning · Diffusion (LoR
 
 **Generative AI & Agents**
 
-![LangChain](https://img.shields.io/badge/LangChain-1E1B4B?style=for-the-badge&logo=langchain&logoColor=A78BFA)
-![LangGraph](https://img.shields.io/badge/LangGraph-1E1B4B?style=for-the-badge&logo=langgraph&logoColor=A78BFA)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-1E1B4B?style=for-the-badge&logo=huggingface&logoColor=22D3EE)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-1E1B4B?style=for-the-badge&logo=openai&logoColor=22D3EE)
-![Claude](https://img.shields.io/badge/Claude_API-1E1B4B?style=for-the-badge&logo=anthropic&logoColor=F472B6)
+![LangChain](https://img.shields.io/badge/LangChain-2B211C?style=for-the-badge&logo=langchain&logoColor=F3ECE4)
+![LangGraph](https://img.shields.io/badge/LangGraph-2B211C?style=for-the-badge&logo=langgraph&logoColor=F3ECE4)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-2B211C?style=for-the-badge&logo=huggingface&logoColor=F3ECE4)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-2B211C?style=for-the-badge&logo=openai&logoColor=F3ECE4)
+![Claude](https://img.shields.io/badge/Claude_API-2B211C?style=for-the-badge&logo=anthropic&logoColor=F3ECE4)
 
 ```
 RAG · Multi-Agent Orchestration · Prompt Engineering
-Sentence Transformers · Cross-Encoder Reranking · FAISS · ChromaDB · pgvector · Qdrant
+Sentence Transformers · Cross-Encoder Reranking · FAISS · ChromaDB · Pinecone · pgvector · Qdrant
 ```
 
 **Backend, Frontend & Mobile**
 
 [![Web](https://skillicons.dev/icons?i=fastapi,flask,django,react,nextjs,vite,tailwind,flutter,wordpress&theme=dark)](https://skillicons.dev)
 
-![Streamlit](https://img.shields.io/badge/Streamlit-1E1B4B?style=for-the-badge&logo=streamlit&logoColor=F472B6)
+![Streamlit](https://img.shields.io/badge/Streamlit-2B211C?style=for-the-badge&logo=streamlit&logoColor=F3ECE4)
 
 **Data & DevOps**
 
@@ -154,13 +148,15 @@ Sentence Transformers · Cross-Encoder Reranking · FAISS · ChromaDB · pgvecto
 
 ## `> featured.projects`
 
+Case studies: **[yousifcreates.dev/portfolio](https://yousifcreates.dev/portfolio)**
+
 | Project | Description | Stack |
 |---|---|---|
-| **[RozNoor](https://roznoor.up.railway.app)** | Remote patient-monitoring platform for heart-failure & post-surgical patients. Rule-engine risk scoring (Green → Red), LLM symptom extraction from English/Roman Urdu voice diaries, doctor alerts. Live web + Android app. | `FastAPI` `React` `Flutter` `PostgreSQL` `Claude API` `Docker` |
+| **[RozNoor](https://roznoor.up.railway.app)** | **National Finalist, Alibaba Cloud AI Hackathon Pakistan 2026.** Two-person project by Esha and me. Remote patient-monitoring prototype for heart-failure & post-surgical patients. Rule-engine risk scoring (Green → Red), LLM symptom extraction from English/Roman Urdu voice diaries, doctor alerts. Live web + Android app. Not a medical device. | `FastAPI` `React` `Flutter` `PostgreSQL` `Claude API` `Docker` |
 | **[CiteMind AI](https://github.com/YousifCreates/CiteMind-AI-Web)** | Multi-agent learning & research platform: planner → retrieval → teaching agents, two-stage RAG over arXiv / Semantic Scholar / OpenAlex, AI roadmaps and adaptive assessments. | `FastAPI` `React` `TypeScript` `pgvector` `Anthropic` `OpenAI` |
-| **[PakTax AI](https://github.com/YousifCreates/Paktax-AI)** | Multilingual RAG assistant for Pakistani FBR income-tax filing in English, Urdu & Roman Urdu, grounded in official FBR documents. | `Flask` `LangChain` `ChromaDB` `GPT-4o-mini` `multilingual-e5` |
+| **[PakTax AI](https://github.com/YousifCreates/Paktax-AI)** | Multilingual RAG assistant for Pakistani FBR income-tax filing in English, Urdu & Roman Urdu, grounded in official FBR documents. | `Flask` `LangChain` `Pinecone` `GPT-4o-mini` `multilingual-e5` |
 | **CV Intelligence v2.0** | AI recruitment platform: OCR/NLP resume parsing, semantic candidate–job matching, ATS workflows *(private, in development)*. | `Next.js` `FastAPI` `Qdrant` `Redis` `Kubernetes` |
-| **[ThreatVision](https://github.com/YousifCreates/Threat-Vision)** | Real-time weapon & threat detection on images, video and live webcam with detection logging. | `Python` `Roboflow` `OpenCV` `Streamlit` |
+| **[ThreatVision](https://github.com/YousifCreates/Threat-Vision)** | Real-time weapon & threat detection on images, video and live webcam with detection logging. | `Python` `ONNX` `OpenCV` `Streamlit` |
 | **[TextSum AI](https://github.com/YousifCreates/TextSum)** | Conversational long-text summarizer with memory, as CLI and web app. | `LangChain` `OpenAI` `Streamlit` |
 | **[MedMNIST Tissue Classification](https://github.com/YousifCreates/MedMNIST-Tissue-Classification)** | CNN classifying 9 colorectal histopathology tissue types (PathMNIST, ~107K images). | `PyTorch` `CNN` |
 | **[Fake News Detector](https://github.com/YousifCreates/Fake-News-Detector)** | News credibility classifier with a reproducible training pipeline. | `scikit-learn` `TF-IDF` `Logistic Regression` |
@@ -284,14 +280,12 @@ visitor@yousifcreates:~$ tail learning.log
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YousifCreates&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E2E8F0&ring_color=A78BFA&count_private=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousifCreates&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0&langs_count=8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YousifCreates&show_icons=true&hide_border=true&bg_color=2B211C&title_color=F3ECE4&icon_color=C0502A&text_color=D8CABE&ring_color=C0502A&count_private=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousifCreates&layout=compact&hide_border=true&bg_color=2B211C&title_color=F3ECE4&text_color=D8CABE&langs_count=8" />
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=YousifCreates&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=E2E8F0&dates=94A3B8&stroke=1E1B4B&currStreakNum=FFFFFF&sideNums=FFFFFF)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=YousifCreates&hide_border=true&background=2B211C&ring=C0502A&fire=C0502A&currStreakLabel=C9A793&sideLabels=D8CABE&dates=C9A793&stroke=A47864&currStreakNum=F3ECE4&sideNums=F3ECE4)](https://git.io/streak-stats)
 
-<img width="95%" src="https://ghchart.rshah.org/6D28D9/YousifCreates" alt="Yousif's GitHub contribution chart" />
-
-<img src="https://github-trophies.vercel.app/?username=YousifCreates&theme=dracula&no-frame=true&no-bg=true&margin-w=8&row=1" alt="Trophies" />
+<img width="95%" src="https://ghchart.rshah.org/C0502A/YousifCreates" alt="Yousif's GitHub contribution chart" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YousifCreates/YousifCreates/output/github-contribution-grid-snake-dark.svg" />
@@ -311,6 +305,7 @@ visitor@yousifcreates:~$ contact
 
 ```python
 contact = {
+    "website"     : "yousifcreates.dev",
     "github"      : "github.com/YousifCreates",
     "linkedin"    : "linkedin.com/in/yousifcreates",
     "upwork"      : "upwork.com/freelancers/yousifcreates",
@@ -325,12 +320,13 @@ print("Let's build something cool together!")
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yousifcreates-1E1B4B?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://linkedin.com/in/yousifcreates)
-[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-1E1B4B?style=for-the-badge&logo=upwork&logoColor=F472B6)](https://www.upwork.com/freelancers/yousifcreates)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-yousifcreates-1E1B4B?style=for-the-badge&logo=huggingface&logoColor=A78BFA)](https://huggingface.co/yousifcreates)
-[![Credly](https://img.shields.io/badge/Credly-yousifcreates-1E1B4B?style=for-the-badge&logo=credly&logoColor=22D3EE)](https://www.credly.com/users/yousifcreates)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--0708--6695-1E1B4B?style=for-the-badge&logo=orcid&logoColor=A78BFA)](https://orcid.org/0009-0003-0708-6695)
-[![Email](https://img.shields.io/badge/Email-yousifcreates%40gmail.com-1E1B4B?style=for-the-badge&logo=gmail&logoColor=F472B6)](mailto:yousifcreates@gmail.com)
+[![Website](https://img.shields.io/badge/Website-yousifcreates.dev-C0502A?style=for-the-badge)](https://yousifcreates.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yousifcreates-2B211C?style=for-the-badge&logo=linkedin&logoColor=F3ECE4)](https://linkedin.com/in/yousifcreates)
+[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-2B211C?style=for-the-badge&logo=upwork&logoColor=F3ECE4)](https://www.upwork.com/freelancers/yousifcreates)
+[![HuggingFace](https://img.shields.io/badge/HuggingFace-yousifcreates-2B211C?style=for-the-badge&logo=huggingface&logoColor=F3ECE4)](https://huggingface.co/yousifcreates)
+[![Credly](https://img.shields.io/badge/Credly-yousifcreates-2B211C?style=for-the-badge&logo=credly&logoColor=F3ECE4)](https://www.credly.com/users/yousifcreates)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--0708--6695-2B211C?style=for-the-badge&logo=orcid&logoColor=F3ECE4)](https://orcid.org/0009-0003-0708-6695)
+[![Email](https://img.shields.io/badge/Email-yousifcreates%40gmail.com-2B211C?style=for-the-badge&logo=gmail&logoColor=F3ECE4)](mailto:yousifcreates@gmail.com)
 
 </div>
 
@@ -348,6 +344,6 @@ Thanks for visiting. Keep building.
 
 <sub><code>// turning research into production-ready AI systems · one commit at a time</code></sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:22D3EE,50:6D28D9,100:1E1B4B&section=footer" />
+<a href="https://yousifcreates.dev/contact"><img width="100%" src="assets/footer.svg" alt="Have an AI project in mind? yousifcreates.dev/contact" /></a>
 
 </div>
